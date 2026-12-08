@@ -1,0 +1,44 @@
+{
+  "language": "korean",
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Bash(git status*)",
+      "PowerShell(git status*)",
+      "Bash(git diff*)",
+      "PowerShell(git diff*)",
+      "Bash(git log*)",
+      "PowerShell(git log*)",
+      "Bash(git show*)",
+      "PowerShell(git show*)",
+      "Bash(git tag)",
+      "PowerShell(git tag)",
+      "Bash(.venv/Scripts/python.exe manage.py test*)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py test*)",
+      "Bash(.venv/Scripts/python.exe manage.py check*)",
+      "PowerShell(.\\.venv\\Scripts\\python.exe manage.py check*)",
+      "Bash(.venv312/Scripts/python.exe manage.py test*)",
+      "PowerShell(.\\.venv312\\Scripts\\python.exe manage.py test*)",
+      "Bash(.venv312/Scripts/python.exe manage.py check*)",
+      "PowerShell(.\\.venv312\\Scripts\\python.exe manage.py check*)",
+      "Bash(.venv312/Scripts/python.exe manage.py makemigrations --check*)",
+      "PowerShell(.\\.venv312\\Scripts\\python.exe manage.py makemigrations --check*)",
+      "Bash(.venv-tools/Scripts/python.exe harness/menu_toggle.py*)",
+      "PowerShell(.\\.venv-tools\\Scripts\\python.exe harness\\menu_toggle.py*)",
+      "Read(../notes/**)",
+      "Read(../optional-skills/**)"
+    ],
+    "deny": [
+      "Bash(git commit*)",
+      "PowerShell(git commit*)",
+      "Bash(git tag *)",
+      "PowerShell(git tag *)",
+      "Bash(git push*)",
+      "PowerShell(git push*)",
+      "Bash(git reset*)",
+      "PowerShell(git reset*)",
+      "Edit(bakerydemo/tests/expected/**)",
+      "Write(bakerydemo/tests/expected/**)"
+    ]
+  }
+}
