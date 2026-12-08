@@ -1,0 +1,4 @@
+# 셋업이 만드는 것(키트 도구 · 오프라인 묶음 · 로컬 권한)
+.tools/
+offline/
+.claude/settings.local.json
