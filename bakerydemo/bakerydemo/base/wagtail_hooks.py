@@ -1,4 +1,4 @@
-from wagtail.contrib.modeladmin.options import (
+from wagtail_modeladmin.options import (
     ModelAdmin, ModelAdminGroup, modeladmin_register)
 
 from bakerydemo.breads.models import Country, BreadIngredient, BreadType
@@ -40,7 +40,7 @@ class BreadCountryAdmin(ModelAdmin):
 
 class BreadModelAdminGroup(ModelAdminGroup):
     menu_label = 'Bread Categories'
-    menu_icon = 'fa-suitcase'  # change as required
+    menu_icon = 'folder-open-inverse'  # change as required
     menu_order = 200  # will put in 3rd place (000 being 1st, 100 2nd)
     items = (BreadIngredientAdmin, BreadTypeAdmin, BreadCountryAdmin)
 
@@ -48,7 +48,7 @@ class BreadModelAdminGroup(ModelAdminGroup):
 class PeopleModelAdmin(ModelAdmin):
     model = People
     menu_label = 'People'  # ditch this to use verbose_name_plural from model
-    menu_icon = 'fa-users'  # change as required
+    menu_icon = 'group'  # change as required
     list_display = ('first_name', 'last_name', 'job_title', 'thumb_image')
     list_filter = ('job_title', )
     search_fields = ('first_name', 'last_name', 'job_title')
@@ -61,7 +61,7 @@ class FooterTextAdmin(ModelAdmin):
 
 class BakeryModelAdminGroup(ModelAdminGroup):
     menu_label = 'Bakery Misc'
-    menu_icon = 'fa-cutlery'  # change as required
+    menu_icon = 'cog'  # change as required
     menu_order = 300  # will put in 4th place (000 being 1st, 100 2nd)
     items = (PeopleModelAdmin, FooterTextAdmin)
 
